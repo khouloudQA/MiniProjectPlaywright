@@ -1,0 +1,18 @@
+
+# Dependencies
+node_modules/
+
+# Playwright artifacts
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+
+# Browser downloads and local caches
+ms-playwright/
+playwright-browsers/
+playwright-browsers-debug/
+
+# Editor settings
+.vscode/

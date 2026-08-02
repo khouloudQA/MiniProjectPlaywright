@@ -1,0 +1,20 @@
+{
+  "name": "miniproject_playwright",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "postinstall": "npx playwright install",
+    "install-browsers": "npx playwright install",
+    "test-webkit": "npx playwright test tests/test-3.spec.ts --project=webkit",
+    "test-all-browsers": "npx playwright test tests/test-3.spec.ts --project=chromium --project=firefox --project=webkit"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.61.1",
+    "@types/node": "^26.1.1"
+  }
+}
